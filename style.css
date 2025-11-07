@@ -1,0 +1,51 @@
+
+.arena{
+    width: 100vw;
+    height: 50vw;
+    position: absolute;
+}
+.mega{
+    position: relative;
+    left: 37%;
+    top: 30vh
+}
+.corredor{
+    position: relative;
+    left: 24%;
+    top: 42vh;
+}
+.mao{
+    position: relative;
+    background-color: #572a12;
+    width: 30vw;
+    height: 10vw;
+    left: 70%;
+    margin-top: 29vw;
+    border-radius: 2vw;
+}
+.knight{
+    position: relative;
+    height: 10vw;
+}
+.canon{
+    position: relative;
+    height: 8.3vw;
+    margin-bottom: 1.5rem;
+}
+.ice{
+    position: relative;
+    height: 8.6vw;
+    margin-bottom: 0.7rem;
+    margin-left: 1rem;
+}
+.dropzoneCentro{
+    position: absolute;
+    top: 28.5vw;
+    background-color: rgb(255, 255, 255);
+    width: 20rem;
+    height: 20rem;
+    margin-left: 130rem;
+    border-radius: 3rem;
+    opacity: 30%;
+}
+
